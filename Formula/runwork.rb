@@ -1,26 +1,26 @@
 class Runwork < Formula
   desc "CLI for Runwork - develop, preview, and deploy Runwork apps"
   homepage "https://www.runwork.ai"
-  version "0.39.3"
+  version "0.40.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/runwork-ai/cli/releases/download/v0.39.3/runwork-darwin-arm64.tar.gz"
-      sha256 "fd04de90ef83b58b3cedc75eee0e224e964bf6ba4f4758954c070367d81f2b04"
+      url "https://github.com/runwork-ai/cli/releases/download/v0.40.0/runwork-darwin-arm64.tar.gz"
+      sha256 "05ef8046a22fdef861cbb1354eeeabbc8cf58a5b51bfc01b846d224522dc2554"
     else
-      url "https://github.com/runwork-ai/cli/releases/download/v0.39.3/runwork-darwin-x64.tar.gz"
-      sha256 "e8cdfe100032889c9b7e0ad0dcd6d468d52711e0974f77883a21a00bf52c7e55"
+      url "https://github.com/runwork-ai/cli/releases/download/v0.40.0/runwork-darwin-x64.tar.gz"
+      sha256 "561cf213d6a78cdc7470a739f0ff9afe5a5dddf478543e46fb6792e78d97057f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/runwork-ai/cli/releases/download/v0.39.3/runwork-linux-arm64.tar.gz"
-      sha256 "2bbda4f8cd1dad28dc8d2b6fad3d0bbcd186ca8d49fe82b6e946b40f822da9f4"
+      url "https://github.com/runwork-ai/cli/releases/download/v0.40.0/runwork-linux-arm64.tar.gz"
+      sha256 "9fdacdd9181431f528d8056bac3a663b5a4d4f704817add1fe689250810de5d8"
     else
-      url "https://github.com/runwork-ai/cli/releases/download/v0.39.3/runwork-linux-x64.tar.gz"
-      sha256 "1ed8540cfac57a5cb30f534c3e0b19e7c9d9ebe6fbf335180808ef872958ecf2"
+      url "https://github.com/runwork-ai/cli/releases/download/v0.40.0/runwork-linux-x64.tar.gz"
+      sha256 "72721890db36c041617398252a2859917e124efbb8626fe190b60fbf947496cf"
     end
   end
 
