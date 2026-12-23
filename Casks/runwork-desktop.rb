@@ -1,12 +1,12 @@
 cask "runwork-desktop" do
-  version "0.38.0"
+  version "0.39.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/runwork-ai/desktop/releases/download/v0.38.0/Runwork_0.38.0_aarch64.dmg"
-    sha256 "a3a5557bf00bcfd02471f3e21985e140f469159d14e0f70690e41a77f9140856"
+    url "https://github.com/runwork-ai/desktop/releases/download/v0.39.0/Runwork_0.39.0_aarch64.dmg"
+    sha256 "daaa2498acbafb480f26dba2f679a576d5e69ce582f29f0e616f95d43d3a6a31"
   else
-    url "https://github.com/runwork-ai/desktop/releases/download/v0.38.0/Runwork_0.38.0_x64.dmg"
-    sha256 "86f29d05578359e4a038e91a1a27b3bd69363f0ad329c6ee1e0a942fd4c55c75"
+    url "https://github.com/runwork-ai/desktop/releases/download/v0.39.0/Runwork_0.39.0_x64.dmg"
+    sha256 "bea307239b3f9477011900d10b01a20bafdb2715ce34f7be66b516bb5f143cd9"
   end
 
   name "Runwork"
